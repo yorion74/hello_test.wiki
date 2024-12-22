@@ -1,0 +1,1 @@
+git push -u origin main 하기전에 github>myid > setting > developer > create new token(classic)
